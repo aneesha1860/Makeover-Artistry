@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="makeover.css">
+    <title>Portfolio - Makeover Artistry</title>
+</head>
+<body>
+    <header class="navbar">
+
+        <img src="Artistry_Images/logo.png" alt="Logo of Makeover Artistry" class="logo">
+
+        <button class="menu-toggle"><i class="fa fa-bars"></i></button>
+
+        <nav class="nav-links">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="#" class="active">Portfolio</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="search-user">
+            <div class="search-box">
+                <input type="text" placeholder="Search"/>
+                <i class="fa fa-search"></i>
+            </div>
+        </div>
+
+        <a class="user-icon" href="signup.html"><i class="fa-regular fa-user"></i></a>
+    </header>
+
+    <main>
+        <div class="gallery-container">
+            <div class="gallery">
+                <img src="Artistry_Images/bridal.jpeg" alt="Image1">
+                <img src="Artistry_Images/service-image5.jpeg" alt="Image2">
+                <img src="Artistry_Images/face3.png" alt="Image3">
+                <img src="Artistry_Images/face4.jpg" alt="Image4">          
+                <img src="Artistry_Images/face5.jpg" alt="Image5">
+                <img src="Artistry_Images/party.jpg" alt="Image6">
+                <img src="Artistry_Images/hairst2.jpg" alt="Iamge7"> 
+                <img src="Artistry_Images/hairst.jpg" alt="Image8">  
+                <img src="Artistry_Images/service-image4.jpg" alt="Image9">  
+                <img src="Artistry_Images/face6.jpg" alt="Image10">  
+                <img src="Artistry_Images/face7.jpg" alt="Image11"> 
+                <img src="Artistry_Images/face8.jpg" alt="Image12">  
+                <img src="Artistry_Images/face9.jpg" alt="Image13"> 
+                <img src="Artistry_Images/face10.jpg" alt="Image14">  
+                <img src="Artistry_Images/service-image1.jpg" alt="Image15"> 
+            </div0>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Services</li>
+                    <li>Portfolio</li>
+                    <li>Contact</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h2>Services</h2>
+                <ul>
+                    <li>Mission</li>
+                    <li>Integration</li>
+                    <li>Features</li>
+                    <li>Pricing</li>
+                    <li>Industries</li>
+                </ul>
+            </div>
+
+            <div class="footer-section footer-section2">
+                <h2>Other Links</h2>
+                <ul>
+                    <li>Blog</li>
+                    <li>Testimonials</li>
+                    <li>Privacy Policy</li>
+                    <li>Cancellation and Refund</li>
+                    <li>Terms of Service</li>
+                </ul>
+            </div>
+
+            <div class="footer-section contact">
+                <h2>Contact Info</h2>
+                <p><i class="fa fa-map-marker" aria-hidden="true"></i><span>8-2-686/DR/9, Banjara Hills, Hyderabad, <br>Telangana 500034</span></p>
+                <p><i class="fa fa-phone" aria-hidden="true"></i>+91-869-011-0011</p>
+                <p><i class="fa fa-envelope" aria-hidden="true"></i>bookingmyna@gmail.com</p>
+            </div>
+        </div>
+
+        <div class="footer-container2">
+            <p class="copyrights">&copy; 2008-2025 Makeover booking service. All Rights Reseved</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-square-x-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook-square"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+    
+</body>
+</html>
